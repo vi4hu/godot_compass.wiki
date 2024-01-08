@@ -60,9 +60,6 @@ Property | Explanation | Default |
 ![media](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjgyNzBjNTM2M2ZjYzRjZDc3ZDIwNTRmYTQ4NDYzYjUwNjJjNGEzZCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/bvR3MilNYVsjbbTb7x/giphy.gif)
 
 Check out the given `example.tscn` for 3d games and `example2d.tscn` for 2d games in [example][l0].
-> use left/right arrow button to rotate camera for 3d example
-
-> use Q(left) and R(right) for 2d example
 
 [l0]: ./addons/compass/example
 [l1]: ./addons/compass/resources/container3d.mesh
