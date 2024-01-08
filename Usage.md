@@ -57,7 +57,11 @@ Property | Explanation | Default |
 | Rotate Container | Check to rotate Container instead of Needle | `false` |
 
 ### Example
-![media](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjgyNzBjNTM2M2ZjYzRjZDc3ZDIwNTRmYTQ4NDYzYjUwNjJjNGEzZCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/bvR3MilNYVsjbbTb7x/giphy.gif)
+
+### Example
+2D | 3D
+-- | --
+![compass2d (1)](https://github.com/vi4hu/godot_compass/assets/66784253/6fb77fb2-0896-4b87-ba2e-ef380c07b1b8) | ![compass3d](https://github.com/vi4hu/godot_compass/assets/66784253/24b2a608-fd6b-40fe-a380-8bad7091c96a)
 
 Check out the given `example.tscn` for 3d games and `example2d.tscn` for 2d games in [example][l0].
 
