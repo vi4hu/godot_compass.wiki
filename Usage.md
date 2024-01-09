@@ -59,9 +59,14 @@ Property | Explanation | Default |
 ### Example
 
 ### Example
-2D | 3D
--- | --
-![compass2d (1)](https://github.com/vi4hu/godot_compass/assets/66784253/6fb77fb2-0896-4b87-ba2e-ef380c07b1b8) | ![compass3d](https://github.com/vi4hu/godot_compass/assets/66784253/24b2a608-fd6b-40fe-a380-8bad7091c96a)
+
+Example 2D
+
+https://github.com/vi4hu/godot_compass/assets/66784253/2ef196f3-6a0d-4775-94ab-ea6cf020f270
+
+Example 3D
+
+https://github.com/vi4hu/godot_compass/assets/66784253/e9ac1bd1-ae2b-4809-89a9-d961f8568210
 
 Check out the given `example.tscn` for 3d games and `example2d.tscn` for 2d games in [example][l0].
 
