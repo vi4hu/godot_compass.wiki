@@ -70,7 +70,7 @@ https://github.com/vi4hu/godot_compass/assets/66784253/e9ac1bd1-ae2b-4809-89a9-d
 
 Check out the given `example.tscn` for 3d games and `example2d.tscn` for 2d games in [example][l0].
 
-[l0]: ./addons/compass/example
+[l0]: https://github.com/vi4hu/godot_compass/tree/4.2.x/addons/compass/example
 [l1]: ./addons/compass/resources/container3d.mesh
 [l2]: ./addons/compass/resources/needle3d.mesh
 [l3]: ./addons/compass/resources/container2d.png
