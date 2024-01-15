@@ -1,5 +1,9 @@
 # Godot Compass :compass:
 
+<div style="display:flex;justify-content:center;">
+   <img src="https://img.youtube.com/vi/X9EqpT1isbE/0.jpg" />
+</div>
+
 **Compass** implementation for different needs in **Godot Engine**, written in **GDScript**.
 
 This project is a Godot Engine addon that adds new **CompassBar**, **Compass3D**, and **Compass2D** Nodes in Editor. These new nodes make easy and fast **Compass** creation possible for 3D and 2D games. It is available under the terms of the **MIT** License.
