@@ -56,9 +56,7 @@ Property | Explanation | Default |
 | Lerp Speed | Smoothing (0.01, 0.5) | `0.1` |
 | Rotate Container | Check to rotate Container instead of Needle | `false` |
 
-### Example
-
-### Example
+### Examples
 
 Example 2D
 
