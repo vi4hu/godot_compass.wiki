@@ -20,6 +20,10 @@ This project is a Godot Engine addon that adds new **CompassBar**, **Compass3D**
 - Make sure you have removed all the attached Compass Nodes from Scenes.
 - Delete the `res://addons/compass` directory from your project. Make sure to delete it using the Godot editor instead of your default file system program.
 
+## Compatibility
+
+Older Godot Engine versions are available in their respective branches. Make sure to download or clone the branch matching your Godot version. If your Godot version is not available, download the closest lower version and open it in your current version. It should work in most cases.
+
 ## Usage
 1. Search and add CompassBar/Compass3D/Compass2D using Ctrl-A or Add Node button
 2. Assign the Parent property for rotation calculation, **Parent** is the **rotating node**
